@@ -1,29 +1,19 @@
 {
-  "generatedAt": "2026-12-10T21:50:40.239Z",
+  "generatedAt": "2026-12-11T22:45:25.117Z",
   "lookbackHours": 336,
   "podcasts": [
     {
       "source": "podcast",
       "name": "Bankless",
-      "title": "Tokenizing Latin America: Six Currencies, One Financial System | Sebastian Serrano",
-      "guid": "flightcast:01M6YBC0SAZBN9KHM3AN7CZ2P1",
+      "title": "Why the Near $NRR ETF is Different | Hunter Horsley and Sal Ternullo",
+      "guid": "flightcast:01M45T54NA9NW8SN77V54AVCDT",
       "url": "https://www.youtube.com/@Bankless",
       "podcastUrl": "https://www.youtube.com/@Bankless",
-      "publishedAt": "2026-11-09T11:30:00.000Z",
-      "description": "What if the next stablecoin boom isn&#39;t in dollars? Ripio co-founder and CEO Sebastian Serrano joins David Hoffman to unpack how Latin America is bringing six local currencies onchain, why self-custody wallet deposits are still so expensive, and how stablecoins could improve cross-border payments. --- 📣SPOTIFY PREMIUM RSS FEED | USE CODE: SPOTIFY2 https://bankless.cc/spotify-premium --- BANKLESS SPONSOR TOOLS: 🔓NEAR | TRADE CONFIDENTIALLY, GET 20% BACK https://bankless.cc/near2026 🌍 RIPIO | LOCAL CURRENCIES, ONCHAIN https://bankless.cc/ripio 🛡️VIZOR | THE WALLET ZCASH DEVS USE https://bankless.cc/vizor 🎯THE DEFI REPORT | ONCHAIN INSIGHTS https://thedefireport.io/bankless --- TIMESTAMPS 0:00 Crypto adoption in Latin America 5:38 Local currencies, FX and the carry trade 8:19 Inside Ripio: crypto infrastructure for LatAm 16:29 Fixing on-ramps with local stablecoins 28:26 Wrapped fiat: business model and cross-border payments 35:29 Distribution and which blockchains 42:14 Regulators, banks and market growth --- RESOURCES Sebastián Serrano https://x.com/sserrano44 --- Not financial or tax advice. See our investment disclosures here: https://www.bankless.com/disclosures"
-    },
-    {
-      "source": "podcast",
-      "name": "Tokenized",
-      "title": "Solana’s $15bn Agentic Growth Story",
-      "guid": "932d6e1f-a574-4923-a063-322fad01c430",
-      "url": "https://tokenized.simplecast.com/episodes/solanas-15bn-agentic-growth-story-skLRYfv_",
-      "podcastUrl": "https://www.youtube.com/@TokenizedPodcast",
-      "publishedAt": "2026-12-10T16:00:00.000Z",
-      "description": "On Ep. 16 of Agentic Commerce, Simon Taylor, Founder @ Brainfood &#38; Market Dev @ Tempo and Bam Azizi, CEO &#38; Founder @ Mesh are joined by Rishin Sharma, Head of AI Growth @ Solana Foundation to discuss Solana’s AI growth strategy and the evolution of user interfaces, Verified confidential AI inference using onchain attestations and permissionless compute, Solana’s role in Mastercard’s Agent Pay for Machines and more! Timestamps: 00:00 Introduction 07:03 Solana’s AI growth strategy and the evolution of user interfaces 09:13 How stablecoin payments for AI agents compete with traditional cards 13:46 Verified confidential AI inference using onchain attestations and permissionless compute 20:10 Scaling x402 payments and onboarding merchants through Pay.sh 23:03 Solana’s role in Mastercard’s Agent Pay for Machines 25:39 Stablecoin payment demand beyond machine commerce and micropayments 27:53 Pay-per-request protocols versus traditional stablecoin payment methods 30:29 Predictions for autonomous AI agents and payment infrastructure in 2027 33:14 How AI agents could transform onchain trading and wealth management Tokenized is sponsored by Visa A world leader in digital payments, Visa is bridging the gap between traditional financial institutions and innovative blockchain networks, helping players in the payments ecosystem navigate the ever-evolving world of tokenized fiat currencies with confidence and ease. Learn more at visa.com/crypto . Tokenized is also presented by Mesh As the first global crypto payments network, Mesh makes it possible for anyone — or any agent — to pay or get paid instantly, from any wallet, on any chain, anywhere in the world. Learn more at meshpay.com *** We’d also like to remind you that the views or opinions of our contributors today are their own and do not necessarily reflect those of the companies they are representing. Nothing we say should be taken as tax, financial, investment or legal advice, do your own research! &#160; Music by Henry McLean"
+      "publishedAt": "2026-10-05T11:00:00.000Z",
+      "description": "NEAR just got a new institutional gateway, but the ETF may only be the beginning of the story. Bitwise CEO Hunter Horsley and Sovereign’s Sal Ternullo join David to unpack why investors are starting to view NEAR through the lens of AI, how NEAR Intents has already processed more than $32 billion in volume, what staking and token buybacks mean for the asset, and why a future filled with many AI models, chains, agents, and stablecoins could play directly into NEAR’s strengths. --- 📣SPOTIFY PREMIUM RSS FEED | USE CODE: SPOTIFY24 https://bankless.cc/spotify-premium --- BANKLESS SPONSOR TOOLS: 🔓NEAR | TRADE CONFIDENTIALLY, GET 20% BACK https://bankless.cc/near2026 🎯THE DEFI REPORT | ONCHAIN INSIGHTS https://thedefireport.io/bankless 👑BANKLESS CONTENT MCP https://www.bankless.com/premium --- TIMESTAMPS 0:00 NEAR’s New ETF 2:15 Bitwise and NEAR 8:49 Selling NEAR to Investors 12:18 Intents and Buybacks 20:23 Staking and ETF Demand 26:34 The AI Opportunity 33:11 Many Models, Many Chains 38:37 AI Privacy 42:48 Closing Thoughts --- RESOURCES Sal Ternullo https://x.com/sal_ternullo Hunter Horsley https://x.com/HHorsley --- Not financial or tax advice. See our investment disclosures here: https://www.bankless.com/disclosures"
     }
   ],
   "stats": {
-    "podcastEpisodes": 2
+    "podcastEpisodes": 1
   }
 }
