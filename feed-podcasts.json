@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-12-26T12:17:59.798Z",
+  "generatedAt": "2026-12-27T12:32:15.408Z",
   "lookbackHours": 336,
   "podcasts": [
     {
       "source": "podcast",
       "name": "Bankless",
-      "title": "Wall Street, Regulation, and the Future of Money | J. Christopher Giancarlo",
-      "guid": "flightcast:01M5YACEJGQTGWMRJ2ZKHR6GVR",
+      "title": "Tokenizing Latin America: Six Currencies, One Financial System | Sebastian Serrano",
+      "guid": "flightcast:01M6YBC0SAZBN9KHM3AN7CZ2P1",
       "url": "https://www.youtube.com/@Bankless",
       "podcastUrl": "https://www.youtube.com/@Bankless",
-      "publishedAt": "2026-10-27T11:00:00.000Z",
-      "description": "Is crypto building a freer financial system, or giving Wall Street and Washington new ways to control it? Former CFTC Chairman Chris Giancarlo returns to Bankless to unpack crypto&#39;s political battles, why he believes Wall Street will move onto digital rails by 2040, and what the 2008 financial crisis taught him about the limitations of traditional finance. Plus, the evolution of Bitcoin futures and perpetuals, the debate over stablecoins and CBDCs, and why financial privacy may matter more than the technology itself. His new book, The New Adventures of CryptoDad, brings these questions into focus. --- 📣SPOTIFY PREMIUM RSS FEED | USE CODE: SPOTIFY24 https://bankless.cc/spotify-premium --- BANKLESS SPONSOR TOOLS: 🔓NEAR | TRADE CONFIDENTIALLY, GET 20% BACK https://bankless.cc/near2026 🌍 RIPIO | LOCAL CURRENCIES, ONCHAIN https://bankless.cc/ripio 🎯THE DEFI REPORT | ONCHAIN INSIGHTS https://thedefireport.io/bankless 👑BANKLESS CONTENT MCP https://www.bankless.com/premium --- TIMESTAMPS 00:00 CryptoDad&#39;s New Mission 04:36 How Crypto Became Political 12:16 Why the SEC Crackdown Failed 17:09 Bitcoin Futures, Perps, and Regulation 27:54 Passing the CFTC Baton 33:52 Who Controls Digital Finance? 39:40 The 2008 Banking Blind Spot 45:31 Wall Street Moves Onchain 50:52 Privacy and the Digital Dollar --- RESOURCES Christopher Giancarlo https://x.com/giancarloMKTS The New Adventures of CryptoDad https://www.amazon.com/New-Adventures-CryptoDad-Digital-Century/dp/1394431228 --- Not financial or tax advice. See our investment disclosures here: https://www.bankless.com/disclosures"
+      "publishedAt": "2026-11-09T11:30:00.000Z",
+      "description": "What if the next stablecoin boom isn&#39;t in dollars? Ripio co-founder and CEO Sebastian Serrano joins David Hoffman to unpack how Latin America is bringing six local currencies onchain, why self-custody wallet deposits are still so expensive, and how stablecoins could improve cross-border payments. --- 📣SPOTIFY PREMIUM RSS FEED | USE CODE: SPOTIFY2 https://bankless.cc/spotify-premium --- BANKLESS SPONSOR TOOLS: 🔓NEAR | TRADE CONFIDENTIALLY, GET 20% BACK https://bankless.cc/near2026 🌍 RIPIO | LOCAL CURRENCIES, ONCHAIN https://bankless.cc/ripio 🛡️VIZOR | THE WALLET ZCASH DEVS USE https://bankless.cc/vizor 🎯THE DEFI REPORT | ONCHAIN INSIGHTS https://thedefireport.io/bankless --- TIMESTAMPS 0:00 Crypto adoption in Latin America 5:38 Local currencies, FX and the carry trade 8:19 Inside Ripio: crypto infrastructure for LatAm 16:29 Fixing on-ramps with local stablecoins 28:26 Wrapped fiat: business model and cross-border payments 35:29 Distribution and which blockchains 42:14 Regulators, banks and market growth --- RESOURCES Sebastián Serrano https://x.com/sserrano44 --- Not financial or tax advice. See our investment disclosures here: https://www.bankless.com/disclosures"
     }
   ],
   "stats": {
